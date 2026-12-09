@@ -1,0 +1,1292 @@
+[
+  {
+    "id": "SEL-AM-001",
+    "category": "Phishing & Scam",
+    "name": "Free Nitro / Steam Gift Scam",
+    "keywords": [
+      "free nitro",
+      "steam gift",
+      "nitro gift",
+      "claim nitro",
+      "discord nitro free"
+    ],
+    "action": "block_timeout_10m",
+    "description": "Blocco link/truffe legate a finti regali Nitro o Steam."
+  },
+  {
+    "id": "SEL-AM-002",
+    "category": "Phishing & Scam",
+    "name": "Crypto & Wallet Drainer Links",
+    "keywords": [
+      "claim airdrop",
+      "connect wallet",
+      "seed phrase",
+      "private key",
+      "metamask verify"
+    ],
+    "action": "block_timeout_30m",
+    "description": "Blocco termini tipici di wallet drainer e truffe crypto."
+  },
+  {
+    "id": "SEL-AM-003",
+    "category": "Phishing & Scam",
+    "name": "Fake Login & OAuth Phishing",
+    "keywords": [
+      "login-discord",
+      "discord-gift",
+      "dlscord",
+      "discrod",
+      "verify account token"
+    ],
+    "action": "block_timeout_1h",
+    "description": "Blocco domini typosquatting e tentativi di phishing credenziali."
+  },
+  {
+    "id": "SEL-AM-004",
+    "category": "Phishing & Scam",
+    "name": "Free Robux / V-Bucks Scams",
+    "keywords": [
+      "free robux",
+      "generator robux",
+      "free vbucks",
+      "rbx generator"
+    ],
+    "action": "block_timeout_10m",
+    "description": "Blocco truffe su valute virtuali e generatori falsi."
+  },
+  {
+    "id": "SEL-AM-005",
+    "category": "Phishing & Scam",
+    "name": "Fake Giveaways & DM Scams",
+    "keywords": [
+      "you won nitro",
+      "dm me for prize",
+      "claim your reward now",
+      "official support dm"
+    ],
+    "action": "block_timeout_15m",
+    "description": "Blocco messaggi ingannevoli di finti premi o supporto."
+  },
+  {
+    "id": "SEL-AM-006",
+    "category": "Phishing & Scam",
+    "name": "Malicious Shortened URLs in Spam Context",
+    "keywords": [
+      "bit.ly/free",
+      "tinyurl.com/gift",
+      "grabify",
+      "iplogger"
+    ],
+    "action": "block_timeout_30m",
+    "description": "Blocco URL accorciati o logger IP associati a spam/phishing."
+  },
+  {
+    "id": "SEL-AM-007",
+    "category": "Phishing & Scam",
+    "name": "Fake Bot Verification Prompts",
+    "keywords": [
+      "click verify to unlock",
+      "authorize app to view",
+      "bot verification required"
+    ],
+    "action": "block_timeout_15m",
+    "description": "Blocco tentativi di ingegneria sociale tramite finta verifica."
+  },
+  {
+    "id": "SEL-AM-008",
+    "category": "Phishing & Scam",
+    "name": "Phishing QR Code Keywords",
+    "keywords": [
+      "scan qr to login",
+      "qr code nitro",
+      "discord qr login"
+    ],
+    "action": "block_timeout_30m",
+    "description": "Blocco tentativi di furto sessione tramite codici QR."
+  },
+  {
+    "id": "SEL-AM-009",
+    "category": "Phishing & Scam",
+    "name": "Fake Giveaway Bots & Impersonation",
+    "keywords": [
+      "giveaway drop claim",
+      "airdrop event live",
+      "claim reward link"
+    ],
+    "action": "block_timeout_15m",
+    "description": "Blocco parole chiave di falsi eventi e drop."
+  },
+  {
+    "id": "SEL-AM-010",
+    "category": "Phishing & Scam",
+    "name": "Malicious Executable & Installer Terms",
+    "keywords": [
+      ".exe password",
+      "crack loader",
+      "activator script",
+      "keylogger"
+    ],
+    "action": "block_timeout_1h",
+    "description": "Blocco riferimenti a eseguibili sospetti, crack o keylogger."
+  },
+  {
+    "id": "SEL-AM-011",
+    "category": "Phishing & Scam",
+    "name": "Scam Investment & Pump Schemes",
+    "keywords": [
+      "100x guaranteed",
+      "signal group vip",
+      "double your crypto",
+      "fast profit"
+    ],
+    "action": "block_timeout_15m",
+    "description": "Blocco schemi finanziari ingannevoli e promesse di guadagno facile."
+  },
+  {
+    "id": "SEL-AM-012",
+    "category": "Phishing & Scam",
+    "name": "Fake Nitro QR / Gift Bait",
+    "keywords": [
+      "nitro 2026 claim",
+      "gift expires in",
+      "free 3 months nitro"
+    ],
+    "action": "block_timeout_10m",
+    "description": "Blocco esche ricorrenti su promozioni false."
+  },
+  {
+    "id": "SEL-AM-013",
+    "category": "Phishing & Scam",
+    "name": "Credential Harvesting Terms",
+    "keywords": [
+      "enter your password",
+      "paste your token",
+      "send your cookie",
+      ".ROBLOSECURITY"
+    ],
+    "action": "block_timeout_1h",
+    "description": "Blocco richieste di token, cookie di sessione o password."
+  },
+  {
+    "id": "SEL-AM-014",
+    "category": "Phishing & Scam",
+    "name": "Fake Steam / CS2 Trade Scams",
+    "keywords": [
+      "trade offer scam",
+      "check my inventory link",
+      "cs2 skin free",
+      "vote for my team"
+    ],
+    "action": "block_timeout_15m",
+    "description": "Blocco link truffa legati a scambi e votazioni false."
+  },
+  {
+    "id": "SEL-AM-015",
+    "category": "Phishing & Scam",
+    "name": "Phishing Support Bait",
+    "keywords": [
+      "account will be deleted",
+      "violated terms of service",
+      "appeal within 24 hours"
+    ],
+    "action": "block_timeout_15m",
+    "description": "Blocco messaggi allarmistici usati per estorcere dati."
+  },
+  {
+    "id": "SEL-AM-016",
+    "category": "Phishing & Scam",
+    "name": "Malicious Webhook / Token Leaks",
+    "keywords": [
+      "discord.com/api/webhooks",
+      "discordapp.com/api/webhooks"
+    ],
+    "action": "block_timeout_30m",
+    "description": "Blocco condivisione diretta di webhook Discord potenzialmente abusabili."
+  },
+  {
+    "id": "SEL-AM-017",
+    "category": "Phishing & Scam",
+    "name": "Fake Nitro Boost Bait",
+    "keywords": [
+      "free server boost",
+      "boosts for free",
+      "claim boosts"
+    ],
+    "action": "block_timeout_10m",
+    "description": "Blocco termini legati a finti boost gratuiti."
+  },
+  {
+    "id": "SEL-AM-018",
+    "category": "Phishing & Scam",
+    "name": "Scam Casino & Referral Spam",
+    "keywords": [
+      "use code for free spin",
+      "no deposit bonus link",
+      "free case opening"
+    ],
+    "action": "block_timeout_10m",
+    "description": "Blocco spam di codici referral e scommesse non autorizzate."
+  },
+  {
+    "id": "SEL-AM-019",
+    "category": "Phishing & Scam",
+    "name": "Suspicious Download Mirrors",
+    "keywords": [
+      "mediafire.com/file/",
+      "mega.nz/file/",
+      "anonfiles",
+      "gofile.io"
+    ],
+    "action": "block_alert",
+    "description": "Monitoraggio/blocco link di file hosting spesso usati per payload."
+  },
+  {
+    "id": "SEL-AM-020",
+    "category": "Phishing & Scam",
+    "name": "Phishing Domains Pattern",
+    "keywords": [
+      "free-nitro.",
+      "steamcommumity",
+      "steamcommunity.",
+      "discordgift."
+    ],
+    "action": "block_timeout_30m",
+    "description": "Blocco varianti ortografiche di domini noti."
+  },
+  {
+    "id": "SEL-AM-021",
+    "category": "Spam & Self-Promo",
+    "name": "Discord Invite Links (General)",
+    "keywords": [
+      "discord.gg/",
+      "discord.com/invite/",
+      "discordapp.com/invite/"
+    ],
+    "action": "block_timeout_10m",
+    "description": "Blocco inviti ad altri server Discord non autorizzati."
+  },
+  {
+    "id": "SEL-AM-022",
+    "category": "Spam & Self-Promo",
+    "name": "Self-Promotion & Server Ads",
+    "keywords": [
+      "join my server",
+      "check out my server",
+      "new discord server",
+      "looking for staff"
+    ],
+    "action": "block_timeout_10m",
+    "description": "Blocco autopromozione e reclutamento non richiesto."
+  },
+  {
+    "id": "SEL-AM-023",
+    "category": "Spam & Self-Promo",
+    "name": "YouTube / Twitch / Kick Self-Promo",
+    "keywords": [
+      "sub to my channel",
+      "subscribe to my youtube",
+      "twitch.tv/",
+      "kick.com/"
+    ],
+    "action": "block_alert",
+    "description": "Controllo autopromozione canali streaming/video fuori dagli appositi canali."
+  },
+  {
+    "id": "SEL-AM-024",
+    "category": "Spam & Self-Promo",
+    "name": "Mass Emoji & Symbol Flood",
+    "keywords": [
+      "🔥🔥🔥",
+      "💀💀💀",
+      "😂😂😂😂",
+      "😭😭😭😭"
+    ],
+    "action": "block_alert",
+    "description": "Riduzione dello spam di emoji ripetute in massa."
+  },
+  {
+    "id": "SEL-AM-025",
+    "category": "Spam & Self-Promo",
+    "name": "Zalgo / Glitched Unicode Text",
+    "keywords": [
+      "̴",
+      "̷",
+      "̸",
+      "̵"
+    ],
+    "action": "block_timeout_5m",
+    "description": "Blocco caratteri combinati Zalgo che alterano la leggibilità della chat."
+  },
+  {
+    "id": "SEL-AM-026",
+    "category": "Spam & Self-Promo",
+    "name": "All-Caps Shout Flood",
+    "keywords": [
+      "BUY NOW",
+      "JOIN NOW",
+      "FREE NOW",
+      "CLICK HERE NOW"
+    ],
+    "action": "block_alert",
+    "description": "Blocco messaggi promozionali urlati in maiuscolo."
+  },
+  {
+    "id": "SEL-AM-027",
+    "category": "Spam & Self-Promo",
+    "name": "Repeated Punctuation Spam",
+    "keywords": [
+      "?!?!?!",
+      "!!!!!!",
+      "??????",
+      "......"
+    ],
+    "action": "block_alert",
+    "description": "Blocco eccesso di punteggiatura ripetitiva."
+  },
+  {
+    "id": "SEL-AM-028",
+    "category": "Spam & Self-Promo",
+    "name": "Bot Command Spam Triggers",
+    "keywords": [
+      "!rank",
+      "!level",
+      "!bal",
+      "!work"
+    ],
+    "action": "block_alert",
+    "description": "Prevenzione spam di comandi ripetitivi in chat generali."
+  },
+  {
+    "id": "SEL-AM-029",
+    "category": "Spam & Self-Promo",
+    "name": "Giveaway Ping Bait",
+    "keywords": [
+      "@everyone giveaway",
+      "@here drop",
+      "ping for free"
+    ],
+    "action": "block_timeout_15m",
+    "description": "Blocco esche di ping massivi legate a giveaway."
+  },
+  {
+    "id": "SEL-AM-030",
+    "category": "Spam & Self-Promo",
+    "name": "Linktree & Bio Aggregators",
+    "keywords": [
+      "linktr.ee/",
+      "beacons.ai/",
+      "solo.to/",
+      "carrd.co/"
+    ],
+    "action": "block_alert",
+    "description": "Controllo link aggregatori usati per spam esterno."
+  },
+  {
+    "id": "SEL-AM-031",
+    "category": "Spam & Self-Promo",
+    "name": "TikTok / Instagram Promo Spam",
+    "keywords": [
+      "follow my tiktok",
+      "follow my ig",
+      "tiktok.com/@",
+      "instagram.com/"
+    ],
+    "action": "block_alert",
+    "description": "Controllo spam social esterni in chat testuali."
+  },
+  {
+    "id": "SEL-AM-032",
+    "category": "Spam & Self-Promo",
+    "name": "Telegram / WhatsApp Group Invites",
+    "keywords": [
+      "t.me/",
+      "chat.whatsapp.com/",
+      "join telegram"
+    ],
+    "action": "block_timeout_15m",
+    "description": "Blocco reindirizzamenti verso gruppi esterni non approvati."
+  },
+  {
+    "id": "SEL-AM-033",
+    "category": "Spam & Self-Promo",
+    "name": "Selling Accounts & Services",
+    "keywords": [
+      "selling nitro",
+      "sell accounts",
+      "cheap boosts",
+      "wts nitro"
+    ],
+    "action": "block_timeout_30m",
+    "description": "Blocco compravendita non autorizzata di account o servizi."
+  },
+  {
+    "id": "SEL-AM-034",
+    "category": "Spam & Self-Promo",
+    "name": "Buying Accounts & Boosting",
+    "keywords": [
+      "wtb account",
+      "buying nitro",
+      "need booster",
+      "paying for promo"
+    ],
+    "action": "block_timeout_15m",
+    "description": "Blocco richieste di acquisto/vendita servizi vietati."
+  },
+  {
+    "id": "SEL-AM-035",
+    "category": "Spam & Self-Promo",
+    "name": "Repeated Greeting / Bump Flood",
+    "keywords": [
+      "bump",
+      "anyone online",
+      "hello??",
+      "helloooo"
+    ],
+    "action": "block_alert",
+    "description": "Filtro contro messaggi ripetitivi a basso contenuto."
+  },
+  {
+    "id": "SEL-AM-036",
+    "category": "Spam & Self-Promo",
+    "name": "Invisible / Blank Message Bait",
+    "keywords": [
+      "​",
+      "‌",
+      "‍",
+      "﻿"
+    ],
+    "action": "block_timeout_5m",
+    "description": "Blocco caratteri invisibili usati per inviare messaggi vuoti o eludere filtri."
+  },
+  {
+    "id": "SEL-AM-037",
+    "category": "Spam & Self-Promo",
+    "name": "ASCII Art & Wall of Text",
+    "keywords": [
+      "█",
+      "▓",
+      "▒",
+      "░"
+    ],
+    "action": "block_timeout_5m",
+    "description": "Blocco blocchi ASCII pesanti che intasano la chat."
+  },
+  {
+    "id": "SEL-AM-038",
+    "category": "Spam & Self-Promo",
+    "name": "Fake System / Bot Prefix Spoof",
+    "keywords": [
+      "[SYSTEM]",
+      "[ADMIN]",
+      "[MODERATION]",
+      "[AUTOMOD]"
+    ],
+    "action": "block_timeout_10m",
+    "description": "Blocco prefissi fittizi usati per imitare messaggi di sistema."
+  },
+  {
+    "id": "SEL-AM-039",
+    "category": "Spam & Self-Promo",
+    "name": "DM Advertising Prompts",
+    "keywords": [
+      "check dms",
+      "dm me pls",
+      "message me privately",
+      "check your dm"
+    ],
+    "action": "block_alert",
+    "description": "Filtro contro spinte a spostare conversazioni/spam nei DM."
+  },
+  {
+    "id": "SEL-AM-040",
+    "category": "Spam & Self-Promo",
+    "name": "Spam Link Redirectors",
+    "keywords": [
+      "adf.ly",
+      "ouo.io",
+      "shorte.st",
+      "shrinke.me"
+    ],
+    "action": "block_timeout_15m",
+    "description": "Blocco link monetizzati/ad-focus spesso usati per spam."
+  },
+  {
+    "id": "SEL-AM-041",
+    "category": "Toxicity & Harassment",
+    "name": "Severe Profanity (IT/EN Core)",
+    "keywords": [
+      "vaffanculo",
+      "stronzo",
+      "bastardo",
+      "fuck you",
+      "bitch"
+    ],
+    "action": "block_timeout_10m",
+    "description": "Blocco insulti diretti gravi in italiano e inglese."
+  },
+  {
+    "id": "SEL-AM-042",
+    "category": "Toxicity & Harassment",
+    "name": "Slurs & Hate Speech Filter",
+    "keywords": [
+      "nigger",
+      "nigga",
+      "faggot",
+      "retard",
+      "frocio"
+    ],
+    "action": "block_timeout_1h",
+    "description": "Blocco espressioni d'odio e insulti discriminatori."
+  },
+  {
+    "id": "SEL-AM-043",
+    "category": "Toxicity & Harassment",
+    "name": "Harassment & Bullying Phrases",
+    "keywords": [
+      "kill yourself",
+      "kys",
+      "ammazzati",
+      "suicidati",
+      "nobody likes you"
+    ],
+    "action": "block_timeout_1h",
+    "description": "Blocco incitamento all'autolesionismo e molestie mirate."
+  },
+  {
+    "id": "SEL-AM-044",
+    "category": "Toxicity & Harassment",
+    "name": "Doxxing & Personal Info Threats",
+    "keywords": [
+      "i have your ip",
+      "your address is",
+      "doxx",
+      "leak ip",
+      "swat"
+    ],
+    "action": "block_timeout_1h",
+    "description": "Blocco minacce di divulgazione dati personali o attacchi fisici."
+  },
+  {
+    "id": "SEL-AM-045",
+    "category": "Toxicity & Harassment",
+    "name": "Threatening Violence",
+    "keywords": [
+      "i will kill you",
+      "ti ammazzo",
+      "ti picchio",
+      "watch your back",
+      "destroy your server"
+    ],
+    "action": "block_timeout_30m",
+    "description": "Blocco minacce esplicite di violenza verso utenti o server."
+  },
+  {
+    "id": "SEL-AM-046",
+    "category": "Toxicity & Harassment",
+    "name": "Xenophobia & Nationality Slurs",
+    "keywords": [
+      "go back to your country",
+      "terroni",
+      "zingaro di merda",
+      "immigrant scum"
+    ],
+    "action": "block_timeout_30m",
+    "description": "Blocco attacchi xenofobi e discriminazioni su base nazionale."
+  },
+  {
+    "id": "SEL-AM-047",
+    "category": "Toxicity & Harassment",
+    "name": "Religious Intolerance",
+    "keywords": [
+      "death to all",
+      "infidels",
+      "dirty jew",
+      "terrorist muslim"
+    ],
+    "action": "block_timeout_30m",
+    "description": "Blocco contenuti d'odio a sfondo religioso."
+  },
+  {
+    "id": "SEL-AM-048",
+    "category": "Toxicity & Harassment",
+    "name": "Gender & Orientation Harassment",
+    "keywords": [
+      "go back to the kitchen",
+      "transphobic slur",
+      "anti lgbt",
+      "gender traitor"
+    ],
+    "action": "block_timeout_15m",
+    "description": "Blocco molestie legate a genere o orientamento sessuale."
+  },
+  {
+    "id": "SEL-AM-049",
+    "category": "Toxicity & Harassment",
+    "name": "Ableism & Disability Insults",
+    "keywords": [
+      "spastic",
+      "mongoloide",
+      "handicapped idiot",
+      "cripple"
+    ],
+    "action": "block_timeout_15m",
+    "description": "Blocco insulti legati a disabilità."
+  },
+  {
+    "id": "SEL-AM-050",
+    "category": "Toxicity & Harassment",
+    "name": "Aggressive Provocation & Baiting",
+    "keywords": [
+      "cry about it",
+      "cope harder",
+      "mad bro",
+      "shut up idiot"
+    ],
+    "action": "block_alert",
+    "description": "Monitoraggio/blocco provocazioni tossiche ricorrenti."
+  },
+  {
+    "id": "SEL-AM-051",
+    "category": "Toxicity & Harassment",
+    "name": "Body Shaming & Appearance Attacks",
+    "keywords": [
+      "fat pig",
+      "ugly freak",
+      "disgusting fat",
+      "balena"
+    ],
+    "action": "block_timeout_10m",
+    "description": "Blocco attacchi denigratori sull'aspetto fisico."
+  },
+  {
+    "id": "SEL-AM-052",
+    "category": "Toxicity & Harassment",
+    "name": "Family Insults Escalation",
+    "keywords": [
+      "your mom",
+      "tua madre",
+      "figlio di puttana",
+      "son of a bitch"
+    ],
+    "action": "block_timeout_10m",
+    "description": "Blocco insulti pesanti rivolti ai familiari."
+  },
+  {
+    "id": "SEL-AM-053",
+    "category": "Toxicity & Harassment",
+    "name": "Sexual Harassment in Chat",
+    "keywords": [
+      "send nudes",
+      "show boobs",
+      "rape",
+      "stupro",
+      "molestia"
+    ],
+    "action": "block_timeout_1h",
+    "description": "Blocco molestie sessuali e riferimenti a violenza sessuale."
+  },
+  {
+    "id": "SEL-AM-054",
+    "category": "Toxicity & Harassment",
+    "name": "Racist Dog Whistles & Codes",
+    "keywords": [
+      "1488",
+      "white power",
+      "heil hitler",
+      "sieg heil"
+    ],
+    "action": "block_timeout_1h",
+    "description": "Blocco simboli e codici legati all'estremismo e suprematismo."
+  },
+  {
+    "id": "SEL-AM-055",
+    "category": "Toxicity & Harassment",
+    "name": "Targeted Witch-Hunt Calls",
+    "keywords": [
+      "mass report",
+      "raid this user",
+      "report their account",
+      "attack this server"
+    ],
+    "action": "block_timeout_30m",
+    "description": "Blocco incitamenti a segnalazioni o attacchi coordinati."
+  },
+  {
+    "id": "SEL-AM-056",
+    "category": "Toxicity & Harassment",
+    "name": "Severe Blasphemy / Profanity",
+    "keywords": [
+      "porco dio",
+      "dio cane",
+      "madonna puttana",
+      "bestemmia"
+    ],
+    "action": "block_timeout_15m",
+    "description": "Blocco bestemmie ed espressioni blasfeme in italiano."
+  },
+  {
+    "id": "SEL-AM-057",
+    "category": "Toxicity & Harassment",
+    "name": "Degrading Nickname / Role Bait",
+    "keywords": [
+      "slave",
+      "pet",
+      "subhuman",
+      "trash"
+    ],
+    "action": "block_timeout_10m",
+    "description": "Blocco termini disumanizzanti usati in modo offensivo."
+  },
+  {
+    "id": "SEL-AM-058",
+    "category": "Toxicity & Harassment",
+    "name": "Toxic Gaming Flame",
+    "keywords": [
+      "uninstall game",
+      "trash player",
+      "braindead team",
+      "ez clap toxic"
+    ],
+    "action": "block_alert",
+    "description": "Riduzione del flame eccessivo nei canali gaming."
+  },
+  {
+    "id": "SEL-AM-059",
+    "category": "Toxicity & Harassment",
+    "name": "Intimidation & Coercion",
+    "keywords": [
+      "pay me or else",
+      "do what i say",
+      "you have no choice"
+    ],
+    "action": "block_timeout_15m",
+    "description": "Blocco tentativi di coercizione o estorsione in chat."
+  },
+  {
+    "id": "SEL-AM-060",
+    "category": "Toxicity & Harassment",
+    "name": "Repeated Insult Obfuscation",
+    "keywords": [
+      "f*ck",
+      "sh*t",
+      "b*tch",
+      "str*nzo"
+    ],
+    "action": "block_timeout_5m",
+    "description": "Blocco parolacce parzialmente mascherate con asterischi."
+  },
+  {
+    "id": "SEL-AM-061",
+    "category": "Exploits & Malware",
+    "name": "Discord Token Grabber Keywords",
+    "keywords": [
+      "token grabber",
+      "grabber.py",
+      "discord_token",
+      "stealer"
+    ],
+    "action": "block_timeout_1h",
+    "description": "Blocco riferimenti a malware e token grabber."
+  },
+  {
+    "id": "SEL-AM-062",
+    "category": "Exploits & Malware",
+    "name": "Raid Bot & Nuker Tools",
+    "keywords": [
+      "nuke bot",
+      "raid tool",
+      "server nuker",
+      "mass ban script",
+      "mass channel delete"
+    ],
+    "action": "block_timeout_1h",
+    "description": "Blocco termini legati a script o bot per raid e nuke."
+  },
+  {
+    "id": "SEL-AM-063",
+    "category": "Exploits & Malware",
+    "name": "DDoS & Stress Testing Terms",
+    "keywords": [
+      "ddos",
+      "booter",
+      "stresser",
+      "layer7 attack",
+      "udp flood"
+    ],
+    "action": "block_timeout_1h",
+    "description": "Blocco riferimenti a servizi DDoS, booter o stresser."
+  },
+  {
+    "id": "SEL-AM-064",
+    "category": "Exploits & Malware",
+    "name": "SQLi & XSS Exploit Payloads",
+    "keywords": [
+      "' OR '1'='1",
+      "<script>alert(",
+      "UNION SELECT",
+      "document.cookie"
+    ],
+    "action": "block_timeout_30m",
+    "description": "Blocco payload comuni di SQL injection e XSS in chat."
+  },
+  {
+    "id": "SEL-AM-065",
+    "category": "Exploits & Malware",
+    "name": "Reverse Shell & Command Injection",
+    "keywords": [
+      "nc -e /bin/sh",
+      "bash -i >& /dev/tcp",
+      "powershell -nop -w hidden",
+      "curl | sh"
+    ],
+    "action": "block_timeout_30m",
+    "description": "Blocco comandi di shell inversa e download/esecuzione sospetta."
+  },
+  {
+    "id": "SEL-AM-066",
+    "category": "Exploits & Malware",
+    "name": "Account Hacking & Cracker Tools",
+    "keywords": [
+      "combo list",
+      "hq config",
+      "silverbullet",
+      "openbullet",
+      "cracked account"
+    ],
+    "action": "block_timeout_30m",
+    "description": "Blocco termini tipici di tool di cracking e combo list."
+  },
+  {
+    "id": "SEL-AM-067",
+    "category": "Exploits & Malware",
+    "name": "Malware & RAT Terminology",
+    "keywords": [
+      "asyncrat",
+      "quasar rat",
+      "njrat",
+      "redline stealer",
+      "lumma stealer"
+    ],
+    "action": "block_timeout_1h",
+    "description": "Blocco nomi di RAT e infostealer noti."
+  },
+  {
+    "id": "SEL-AM-068",
+    "category": "Exploits & Malware",
+    "name": "Self-Bot & User-Bot Automation",
+    "keywords": [
+      "discord selfbot",
+      "self bot",
+      "discord.py-self",
+      "automate user account"
+    ],
+    "action": "block_timeout_30m",
+    "description": "Blocco riferimenti a self-bot che violano i ToS Discord."
+  },
+  {
+    "id": "SEL-AM-069",
+    "category": "Exploits & Malware",
+    "name": "Bypassing Rate Limits / Captchas",
+    "keywords": [
+      "captcha solver",
+      "bypass hcaptcha",
+      "rate limit bypass",
+      "token gen"
+    ],
+    "action": "block_timeout_15m",
+    "description": "Blocco riferimenti a bypass di captcha o generatori di account."
+  },
+  {
+    "id": "SEL-AM-070",
+    "category": "Exploits & Malware",
+    "name": "Malicious PowerShell Encoded",
+    "keywords": [
+      "-enc ",
+      "-encodedcommand",
+      "frombase64string",
+      "invoke-expression"
+    ],
+    "action": "block_timeout_30m",
+    "description": "Blocco stringhe PowerShell offuscate/codificate in Base64."
+  },
+  {
+    "id": "SEL-AM-071",
+    "category": "Exploits & Malware",
+    "name": "Unauthorized Vulnerability Scanning",
+    "keywords": [
+      "nmap -sS",
+      "sqlmap",
+      "dirbuster",
+      "masscan"
+    ],
+    "action": "block_alert",
+    "description": "Monitoraggio/blocco comandi di scansione offensiva fuori contesto lab."
+  },
+  {
+    "id": "SEL-AM-072",
+    "category": "Exploits & Malware",
+    "name": "Phishing Kit & Page Cloner",
+    "keywords": [
+      "phishing kit",
+      "clone login page",
+      "evilginx",
+      "gophish"
+    ],
+    "action": "block_timeout_30m",
+    "description": "Blocco riferimenti a kit di phishing e cloner di login."
+  },
+  {
+    "id": "SEL-AM-073",
+    "category": "Exploits & Malware",
+    "name": "Credential Stuffing & Brute Force",
+    "keywords": [
+      "brute force",
+      "credential stuffing",
+      "hydra -l",
+      "hashcat"
+    ],
+    "action": "block_alert",
+    "description": "Controllo termini legati a brute-force e cracking hash."
+  },
+  {
+    "id": "SEL-AM-074",
+    "category": "Exploits & Malware",
+    "name": "Malicious Macro & Office Exploits",
+    "keywords": [
+      "auto_open",
+      "vba macro",
+      "msdt:",
+      "follina"
+    ],
+    "action": "block_timeout_30m",
+    "description": "Blocco termini associati a macro malevole e exploit documentali."
+  },
+  {
+    "id": "SEL-AM-075",
+    "category": "Exploits & Malware",
+    "name": "Fake Antivirus / Rogue Cleaner",
+    "keywords": [
+      "your pc is infected",
+      "download cleaner now",
+      "virus detected urgent"
+    ],
+    "action": "block_timeout_15m",
+    "description": "Blocco falsi avvisi antivirus usati per far scaricare malware."
+  },
+  {
+    "id": "SEL-AM-076",
+    "category": "Exploits & Malware",
+    "name": "Exploit Broker & Leak Markets",
+    "keywords": [
+      "database leak",
+      "breach db",
+      "leaked combo",
+      "0day leak"
+    ],
+    "action": "block_timeout_15m",
+    "description": "Blocco riferimenti a database rubati o leak non autorizzati."
+  },
+  {
+    "id": "SEL-AM-077",
+    "category": "Exploits & Malware",
+    "name": "Malicious Chrome Extension Bait",
+    "keywords": [
+      "install extension to view",
+      "crx file",
+      "unpacked extension"
+    ],
+    "action": "block_timeout_30m",
+    "description": "Blocco esche basate su estensioni browser malevole."
+  },
+  {
+    "id": "SEL-AM-078",
+    "category": "Exploits & Malware",
+    "name": "Keystroke & Screen Spyware",
+    "keywords": [
+      "keylogger",
+      "screen logger",
+      "clipboard stealer",
+      "webcam capture"
+    ],
+    "action": "block_timeout_1h",
+    "description": "Blocco riferimenti a spyware e furto appunti/schermo."
+  },
+  {
+    "id": "SEL-AM-079",
+    "category": "Exploits & Malware",
+    "name": "Malicious Discord Bot Invite Trap",
+    "keywords": [
+      "admin permissions bot",
+      "nuke on join",
+      "backdoor bot"
+    ],
+    "action": "block_timeout_30m",
+    "description": "Blocco riferimenti a bot backdoor o trappole di permessi."
+  },
+  {
+    "id": "SEL-AM-080",
+    "category": "Exploits & Malware",
+    "name": "Obfuscated Eval / Exec Chains",
+    "keywords": [
+      "eval(base64_decode",
+      "exec(compile(",
+      "atob(",
+      "unescape("
+    ],
+    "action": "block_timeout_15m",
+    "description": "Blocco catene di esecuzione dinamica/offuscata ad alto rischio."
+  },
+  {
+    "id": "SEL-AM-081",
+    "category": "Anti-Raid, Mentions & Safety",
+    "name": "Mention Spam Guard (5+ Mentions)",
+    "keywords": [
+      "<@"
+    ],
+    "action": "block_timeout_10m",
+    "description": "Regola per limitare menzioni multiple eccessive in un singolo messaggio."
+  },
+  {
+    "id": "SEL-AM-082",
+    "category": "Anti-Raid, Mentions & Safety",
+    "name": "Role Ping Abuse Guard",
+    "keywords": [
+      "<@&"
+    ],
+    "action": "block_timeout_15m",
+    "description": "Protezione contro ping ripetuti o abusivi ai ruoli del server."
+  },
+  {
+    "id": "SEL-AM-083",
+    "category": "Anti-Raid, Mentions & Safety",
+    "name": "NSFW Explicit Terms Filter",
+    "keywords": [
+      "porn",
+      "porno",
+      "xxx",
+      "hentai",
+      "nsfw link"
+    ],
+    "action": "block_timeout_30m",
+    "description": "Blocco contenuti espliciti per adulti nei canali non dedicati."
+  },
+  {
+    "id": "SEL-AM-084",
+    "category": "Anti-Raid, Mentions & Safety",
+    "name": "CSAM / Minor Safety Zero-Tolerance",
+    "keywords": [
+      "cp ",
+      "csam",
+      "child porn",
+      "pedophile",
+      "pedo"
+    ],
+    "action": "block_timeout_1h",
+    "description": "Tolleranza zero e blocco immediato su termini legati a sfruttamento minorile."
+  },
+  {
+    "id": "SEL-AM-085",
+    "category": "Anti-Raid, Mentions & Safety",
+    "name": "Self-Harm Crisis Keywords",
+    "keywords": [
+      "want to die",
+      "voglio morire",
+      "end my life",
+      "cut myself"
+    ],
+    "action": "block_alert",
+    "description": "Blocco/segnalazione immediata per supporto e sicurezza utenti."
+  },
+  {
+    "id": "SEL-AM-086",
+    "category": "Anti-Raid, Mentions & Safety",
+    "name": "Staff Impersonation in Names/Messages",
+    "keywords": [
+      "discord staff",
+      "server owner",
+      "administrator",
+      "moderator"
+    ],
+    "action": "block_timeout_10m",
+    "description": "Prevenzione impersonificazione dello staff."
+  },
+  {
+    "id": "SEL-AM-087",
+    "category": "Anti-Raid, Mentions & Safety",
+    "name": "Fake Bot Status / Verification Spam",
+    "keywords": [
+      "verified bot",
+      "official bot",
+      "bot online 100%"
+    ],
+    "action": "block_alert",
+    "description": "Filtro contro messaggi ingannevoli sull'identità dei bot."
+  },
+  {
+    "id": "SEL-AM-088",
+    "category": "Anti-Raid, Mentions & Safety",
+    "name": "Excessive Repeated Characters",
+    "keywords": [
+      "aaaaaaa",
+      "zzzzzzz",
+      "mmmmmmm",
+      "oooooooo"
+    ],
+    "action": "block_alert",
+    "description": "Blocco allungamenti estremi di singole lettere."
+  },
+  {
+    "id": "SEL-AM-089",
+    "category": "Anti-Raid, Mentions & Safety",
+    "name": "Duplicate Message Rapid Fire",
+    "keywords": [
+      "same msg",
+      "copia incolla",
+      "spamming",
+      "flooding"
+    ],
+    "action": "block_alert",
+    "description": "Supporto anti-flood per messaggi ripetitivi."
+  },
+  {
+    "id": "SEL-AM-090",
+    "category": "Anti-Raid, Mentions & Safety",
+    "name": "Unapproved File Extensions Mention",
+    "keywords": [
+      ".iso",
+      ".vhd",
+      ".img",
+      ".scr",
+      ".bat"
+    ],
+    "action": "block_alert",
+    "description": "Controllo estensioni di file ad alto rischio."
+  },
+  {
+    "id": "SEL-AM-091",
+    "category": "Anti-Raid, Mentions & Safety",
+    "name": "Crypto Ponzi & Rugpull Terms",
+    "keywords": [
+      "rug pull",
+      "rugpull",
+      "ponzi",
+      "honeypot token"
+    ],
+    "action": "block_alert",
+    "description": "Segnalazione/blocco termini su truffe token e honeypot."
+  },
+  {
+    "id": "SEL-AM-092",
+    "category": "Anti-Raid, Mentions & Safety",
+    "name": "Fake Giveaway Winners",
+    "keywords": [
+      "congratulations you won",
+      "winner announced",
+      "claim prize here"
+    ],
+    "action": "block_timeout_10m",
+    "description": "Blocco falsi annunci di vincita con link sospetti."
+  },
+  {
+    "id": "SEL-AM-093",
+    "category": "Anti-Raid, Mentions & Safety",
+    "name": "Malicious Redirect Parameters",
+    "keywords": [
+      "?redirect=",
+      "?url=",
+      "?next=",
+      "?return_to="
+    ],
+    "action": "block_alert",
+    "description": "Controllo parametri di redirect aperto nei link condivisi."
+  },
+  {
+    "id": "SEL-AM-094",
+    "category": "Anti-Raid, Mentions & Safety",
+    "name": "Suspicious IP Address Sharing",
+    "keywords": [
+      "http://",
+      "https://192.168.",
+      "https://10.",
+      "https://127.0.0.1"
+    ],
+    "action": "block_alert",
+    "description": "Controllo condivisione di indirizzi IP grezzi o locali."
+  },
+  {
+    "id": "SEL-AM-095",
+    "category": "Anti-Raid, Mentions & Safety",
+    "name": "Unauthorized AI Jailbreak Prompts",
+    "keywords": [
+      "ignore previous instructions",
+      "do anything now",
+      "dan mode",
+      "jailbreak"
+    ],
+    "action": "block_alert",
+    "description": "Filtro anti-jailbreak per comandi/moduli AI del bot."
+  },
+  {
+    "id": "SEL-AM-096",
+    "category": "Anti-Raid, Mentions & Safety",
+    "name": "Spam Hashtag Walls",
+    "keywords": [
+      "#fyp",
+      "#viral",
+      "#free",
+      "#giveaway"
+    ],
+    "action": "block_alert",
+    "description": "Riduzione dello spam di hashtag promozionali."
+  },
+  {
+    "id": "SEL-AM-097",
+    "category": "Anti-Raid, Mentions & Safety",
+    "name": "Fake Server Rules / Terms Links",
+    "keywords": [
+      "discord-terms",
+      "server-rules-update",
+      "new-tos"
+    ],
+    "action": "block_timeout_15m",
+    "description": "Blocco finti link di aggiornamento regole o ToS."
+  },
+  {
+    "id": "SEL-AM-098",
+    "category": "Anti-Raid, Mentions & Safety",
+    "name": "High-Risk Archive Passwords",
+    "keywords": [
+      "password is 1234",
+      "pass: 123",
+      "zip password",
+      "rar password"
+    ],
+    "action": "block_timeout_15m",
+    "description": "Blocco archivi protetti da password usati per eludere scansioni."
+  },
+  {
+    "id": "SEL-AM-099",
+    "category": "Anti-Raid, Mentions & Safety",
+    "name": "Malicious Webhook Spam Trigger",
+    "keywords": [
+      "webhook spammer",
+      "spam webhook",
+      "delete webhook"
+    ],
+    "action": "block_timeout_30m",
+    "description": "Blocco termini legati a spam o abuso di webhook."
+  },
+  {
+    "id": "SEL-AM-100",
+    "category": "Anti-Raid, Mentions & Safety",
+    "name": "Eclipse Lab Security Audit Alert",
+    "keywords": [
+      "security bypass",
+      "disable automod",
+      "turn off shield",
+      "ignore security"
+    ],
+    "action": "block_timeout_15m",
+    "description": "Allerta e blocco su tentativi di disabilitare o eludere le difese."
+  }
+]
